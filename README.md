@@ -62,6 +62,12 @@ This project helped me apply both fundamental and advanced concepts in C, with a
 - Server activity logging
 - Docker-based deployment
 
+## Known issues (study project, not for production): 
+- malformed messages can crash the server;
+- no session-based access control;
+- passwords stored in plain text;
+- a loop in user deletion can hang a request.
+
 # Author
 - **Pedro Guilherme Rosa Lutz**
 - **Email: pedrolutz@protonmail.com**
